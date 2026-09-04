@@ -12,7 +12,7 @@
 | Slug | `nyc-taxi-routes` |
 | Paket | `nyc_taxi_routes` (Import mit Underscores) |
 | Typ | DA — Data Analysis |
-| Stack | Pandas · Scikit-learn · Matplotlib/Seaborn · Plotly · Folium · Jupyter · wgnd-toolkit |
+| Stack | Pandas · NumPy · Matplotlib/Seaborn · Jupyter · wgnd-toolkit |
 
 ## Kontext-Einstieg
 

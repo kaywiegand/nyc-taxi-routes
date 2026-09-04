@@ -208,8 +208,9 @@ fleet-size figure — the factors above are relative weightings, not taxi counts
 | :--- | :--- |
 | Language | Python 3.10 |
 | Data | Pandas, NumPy, PyArrow |
-| Visualisation | Matplotlib · Seaborn · Plotly · Folium |
-| ML utilities | Scikit-learn (available, not yet used — no modeling in scope) |
+| Visualisation | Matplotlib · Seaborn |
+| ML utilities | Scikit-learn (declared dependency, not used — no modeling in scope) |
+| Declared, unused | Plotly · Folium (`[da]` extra — maps are plain Matplotlib) |
 | Packaging | uv · pyproject.toml |
 | Toolkit | [wgnd-toolkit](https://github.com/kaywiegand/wgnd-toolkit) — shared analytics helpers |
 | Notebooks | JupyterLab |
