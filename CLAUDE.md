@@ -19,8 +19,8 @@
 **Pflicht-Lesen, kein Skip — auch wenn die Session direkt in diesem Ordner startet:**
 
 1. `/Users/kaywiegand/Workspace/CLAUDE.md` — globale Arbeitsanweisungen
-2. `/Users/kaywiegand/Workspace/docs/personal/STYLE.md` — Kommunikationsregeln (u. a. keine Emojis)
-3. `/Users/kaywiegand/Workspace/docs/CONVENTIONS.md` — Notebook-Konventionen, Wording, **Zahlenformat nach Sprache**
+2. `~/Claude-Workflow/docs/personal/STYLE.md` — Kommunikationsregeln (u. a. keine Emojis)
+3. `~/Claude-Workflow/docs/CONVENTIONS.md` — Notebook-Konventionen, Wording, **Zahlenformat nach Sprache**
 4. `PROCESS_LOG.md` — aktueller Projektstand
 5. `ROADMAP.md` — offene Phasen und Tasks
 
